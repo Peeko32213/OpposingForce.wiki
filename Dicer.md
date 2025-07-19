@@ -1,5 +1,8 @@
+<div align="center">
 
 ![Dicer](https://cdn.modrinth.com/data/cached_images/5efaf1b23fd99e5bc3267ff3602d0f2abd412bc5.png)
+
+</div>
 
 Drops: Nothing
 
