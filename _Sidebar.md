@@ -1,4 +1,4 @@
-### [Home](https://github.com/Peeko32213/OpposingForce/wiki)
+### [[Home|Home]]
 
 ## Mobs
 
