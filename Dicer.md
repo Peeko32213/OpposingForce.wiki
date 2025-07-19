@@ -4,12 +4,9 @@
 
 </div>
 
-Drops: Nothing
+Dicers aren't from this world, some say they come from space, others say they come from another realm. They attack with long, sharp claws and a powerful laser attack at range.
 
-Spawns: Nighttime, everywhere (Overworld)
+## Spawning
+Dicers spawn anywhere in the overworld at night, rarely.
 
-Hostility: Hostile
-
-Health: 32
-
-Info: Attacks players with powerful slicing attacks and a laser beam at range.
+## Drops
