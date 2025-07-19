@@ -10,3 +10,4 @@ Dicers aren't from this world, some say they come from space, others say they co
 Dicers spawn anywhere in the overworld at night, rarely.
 
 ## Drops
+`5`-`10` experience points when killed by a player or tamed mob.
