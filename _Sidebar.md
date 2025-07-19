@@ -1,4 +1,6 @@
 ### [[Home|Home]]
 
-### Mobs
+## Mobs
+
+### Mobs:
 - [[Dicer|Dicer]]
