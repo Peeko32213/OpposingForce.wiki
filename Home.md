@@ -1,4 +1,8 @@
-![Opposing Force](https://media.forgecdn.net/avatars/1332/247/638865941331328169.png)
+<div align="center">
+
+![Opposing Force](https://media.forgecdn.net/avatars/1332/247/638865941331328169.png) 
+
+</div>
 
 # Welcome to the Opposing Force wiki!
 
