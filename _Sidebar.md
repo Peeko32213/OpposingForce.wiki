@@ -2,7 +2,7 @@
 
 ## Mobs
 
-* Dicer
+* [Dicer](https://github.com/Peeko32213/OpposingForce/wiki/Dicer)
 * Frowzy
 * Fire Slime
 * Guzzler
