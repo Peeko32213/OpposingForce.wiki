@@ -1,6 +1,6 @@
-# Home
+## [Home](https://github.com/Peeko32213/OpposingForce/wiki)
 
-## Mobs
+### Mobs
 
 * [Dicer](https://github.com/Peeko32213/OpposingForce/wiki/Dicer)
 * Frowzy
